@@ -1,0 +1,610 @@
+/* =========================================
+   SCIENTIFIC CALCULATOR
+   Professional CSS
+========================================= */
+
+
+/* =========================================
+   1. GLOBAL RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 15px;
+
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    background:
+    grey;
+
+    color: #ffffff;
+}
+
+
+/* =========================================
+   2. CALCULATOR CONTAINER
+========================================= */
+
+.calculator {
+    width: 100%;
+    max-width: 520px;
+
+    padding: 24px;
+
+    background: rgba(14, 21, 39, 0.92);
+
+    border-radius: 28px;
+
+    box-shadow:
+        0 15px 40px yellow;
+        margin-top: 20px;
+    
+
+    
+
+
+/* =========================================
+   3. HEADER
+========================================= */
+
+.calculator-header {
+    display: flex;
+    justify-content: space-between;
+
+
+    gap: 15px;
+
+    margin-bottom: 20px;
+}
+
+.calculator-header h1 {
+    font-size: 30px;
+    font-weight: 700;
+
+    letter-spacing: 0.3px;
+    color: white;
+}
+
+.calculator-header p {
+    margin-top: 5px;
+
+    font-size: 18px;
+    border-style: bold;
+
+    color: yellow;
+}
+
+
+/* =========================================
+   4. DEGREE MODE BUTTON
+========================================= */
+
+.mode-btn {
+    min-width: 62px;
+
+    padding: 10px 13px;
+
+    border: 1px solid rgba(46, 229, 9, 0.15);
+
+    border-radius: 12px;
+
+    background: #0654d1;
+
+    color: #ffffff;
+
+    font-size: 0.82rem;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.mode-btn:hover {
+    background: #1dc504;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 7px 18px rgba(0, 0, 0, 0.25);
+}
+
+.mode-btn:active {
+    transform: scale(0.95);
+}
+
+
+/* =========================================
+   5. DISPLAY
+========================================= */
+
+.display-container {
+    width: 100%;
+
+    min-height: 145px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    padding: 22px;
+
+    margin-bottom: 20px;
+
+    border-radius: 20px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #020617,
+            #0f172a
+        );
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    box-shadow:
+        inset 0 4px 15px rgba(0, 0, 0, 0.35);
+}
+
+
+/* Expression */
+
+.expression {
+    min-height: 30px;
+
+    margin-bottom: 8px;
+
+    text-align: right;
+
+    color: #94a3b8;
+
+    font-size: 0.95rem;
+
+    white-space: nowrap;
+
+    overflow-x: auto;
+
+    scrollbar-width: thin;
+}
+
+
+/* Result */
+
+.display {
+    min-height: 55px;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    text-align: right;
+
+    color: #ffffff;
+
+    font-size: clamp(2rem, 6vw, 3rem);
+
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    overflow-x: auto;
+
+    scrollbar-width: thin;
+}
+
+
+/* =========================================
+   6. BUTTON GRID
+========================================= */
+
+.buttons {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 11px;
+}
+
+
+/* =========================================
+   7. GENERAL BUTTON
+========================================= */
+
+.btn {
+    min-height: 62px;
+
+    border: none;
+
+    border-radius: 16px;
+
+    color: #ffffff;
+
+    font-size: 1.05rem;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    user-select: none;
+
+    transition:
+        transform 0.12s ease,
+        filter 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+
+        background-color: ;
+}
+
+
+/* Hover */
+
+.btn:hover {
+    filter: yellow;
+
+    transform: translateY(-2px);
+}
+
+
+/* Click */
+
+.btn:active {
+    transform: scale(0.94);
+
+    filter: brightness(0.95);
+}
+
+
+/* =========================================
+   8. NUMBER BUTTONS
+========================================= */
+
+.number-btn {
+    background:
+        linear-gradient(
+            145deg,
+            #334155,
+            #1e293b
+        );
+
+    box-shadow:
+        0 5px 12px rgba(0, 0, 0, 0.22);
+}
+
+.number-btn:hover {
+    background:
+        linear-gradient(
+            145deg,
+            #68d905,
+            #33df07
+        );
+}
+
+
+/* =========================================
+   9. OPERATOR BUTTONS
+========================================= */
+
+.operator-btn {
+   background-color: #020617;
+
+    box-shadow:
+        0 5px 14px rgba(219, 225, 219, 0.25);
+}
+
+.operator-btn:hover {
+    background:
+    grey;
+
+}
+
+        
+
+
+/* =========================================
+   10. SCIENTIFIC BUTTONS
+========================================= */
+
+.scientific-btn {
+    background:
+        linear-gradient(
+            145deg,
+            #475569,
+            #334155
+        );
+
+    color: #dbeafe;
+
+    font-size: 0.95rem;
+
+    box-shadow:
+        0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+.scientific-btn:hover {
+    background:
+        linear-gradient(
+            145deg,
+            #1704e1,
+            #2c06d6
+        );
+}
+
+
+/* =========================================
+   11. FUNCTION BUTTONS
+========================================= */
+
+.function-btn {
+    background:
+        linear-gradient(
+            145deg,
+            #7f1d1d,
+            #991b1b
+        );
+
+    color: #fecaca;
+
+    box-shadow:
+        0 5px 14px rgba(127, 29, 29, 0.25);
+}
+
+.function-btn:hover {
+    background:
+        rgba(0, 0, 0, 0.2);
+        
+        
+        );
+}
+
+
+/* =========================================
+   12. EQUAL BUTTON
+========================================= */
+
+.equal-btn {
+    background:
+      blueviolet;
+
+    box-shadow:
+        0 5px 15px rgba(22, 163, 74, 0.28);
+}
+
+.equal-btn:hover {
+    background:
+       black;
+}
+
+
+/* =========================================
+   13. ZERO BUTTON
+========================================= */
+
+.zero-btn {
+    grid-column: span 2;
+}
+
+
+/* =========================================
+   14. FOOTER
+========================================= */
+
+.calculator-footer {
+    margin-top: 20px;
+
+    text-align: center;
+}
+
+.calculator-footer p {
+    color: #64748b;
+
+    font-size: 0.72rem;
+
+    letter-spacing: 0.2px;
+}
+
+
+/* =========================================
+   15. SCROLLBAR
+========================================= */
+
+.expression::-webkit-scrollbar,
+.display::-webkit-scrollbar {
+    height: 4px;
+}
+
+.expression::-webkit-scrollbar-thumb,
+.display::-webkit-scrollbar-thumb {
+    background: #475569;
+
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   16. FOCUS ACCESSIBILITY
+========================================= */
+
+.btn:focus-visible,
+.mode-btn:focus-visible {
+    outline: 3px solid rgba(96, 165, 250, 0.65);
+
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   17. TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 18px 10px;
+    }
+
+    .calculator {
+        padding: 18px;
+
+        border-radius: 22px;
+    }
+
+    .calculator-header h1 {
+        font-size: 1.15rem;
+    }
+
+    .calculator-header p {
+        font-size: 0.7rem;
+    }
+
+    .display-container {
+        min-height: 130px;
+
+        padding: 18px;
+    }
+
+    .btn {
+        min-height: 58px;
+
+        border-radius: 14px;
+
+        font-size: 1rem;
+    }
+
+    .scientific-btn {
+        font-size: 0.88rem;
+    }
+}
+
+
+/* =========================================
+   18. MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 420px) {
+
+    body {
+        padding: 10px 7px;
+    }
+
+    .calculator {
+        padding: 13px;
+
+        border-radius: 20px;
+    }
+
+    .calculator-header {
+        margin-bottom: 15px;
+    }
+
+    .calculator-header h1 {
+        font-size: 1rem;
+    }
+
+    .calculator-header p {
+        font-size: 0.65rem;
+    }
+
+    .mode-btn {
+        min-width: 55px;
+
+        padding: 8px 10px;
+
+        font-size: 0.72rem;
+    }
+
+    .display-container {
+        min-height: 115px;
+
+        padding: 15px;
+
+        margin-bottom: 14px;
+
+        border-radius: 16px;
+    }
+
+    .expression {
+        font-size: 0.8rem;
+    }
+
+    .display {
+        min-height: 45px;
+
+        font-size: 2rem;
+    }
+
+    .buttons {
+        gap: 7px;
+    }
+
+    .btn {
+        min-height: 52px;
+
+        border-radius: 12px;
+
+        font-size: 0.9rem;
+    }
+
+    .scientific-btn {
+        font-size: 0.78rem;
+    }
+
+    .calculator-footer {
+        margin-top: 14px;
+    }
+}
+
+
+/* =========================================
+   19. VERY SMALL DEVICES
+========================================= */
+
+@media (max-width: 330px) {
+
+    .calculator {
+        padding: 10px;
+    }
+
+    .buttons {
+        gap: 5px;
+    }
+
+    .btn {
+        min-height: 46px;
+
+        border-radius: 10px;
+
+        font-size: 0.78rem;
+    }
+
+    .scientific-btn {
+        font-size: 0.7rem;
+    }
+
+    .display {
+        font-size: 1.65rem;
+    }
+}

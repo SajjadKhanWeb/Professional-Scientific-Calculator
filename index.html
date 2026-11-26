@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Professional Scientific Calculator</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main Calculator -->
+    <main class="calculator">
+
+        <!-- Calculator Header -->
+        <header class="calculator-header">
+            <div>
+                <h1>Scientific Calculator</h1>
+                <p>Professional JavaScript Calculator</p> 
+            </div>
+
+           
+        </header>
+
+
+        <!-- Calculator Display -->
+        <section class="display-container">
+
+            <!-- Expression -->
+            <div id="expression" class="expression">
+                0
+            </div>
+
+            <!-- Result -->
+            <div id="display" class="display">
+                0
+            </div>
+
+        </section>
+
+
+        <!-- Calculator Buttons -->
+        <section class="buttons">
+
+            <!-- Row 1 -->
+            <button class="btn function-btn" data-action="clear">
+                AC
+            </button>
+
+            <button class="btn function-btn" data-action="delete">
+                DEL
+            </button>
+
+            <button class="btn function-btn" data-value="%">
+                %
+            </button>
+
+            <button class="btn operator-btn" data-value="/">
+                ÷
+            </button>
+
+
+            <!-- Row 2 -->
+            <button class="btn scientific-btn" data-action="sqrt">
+                √
+            </button>
+
+            <button class="btn scientific-btn" data-action="square">
+                x²
+            </button>
+
+            <button class="btn scientific-btn" data-action="power">
+                xʸ
+            </button>
+
+            <button class="btn operator-btn" data-value="*">
+                ×
+            </button>
+
+
+            <!-- Row 3 -->
+            <button class="btn scientific-btn" data-action="sin">
+                sin
+            </button>
+
+            <button class="btn scientific-btn" data-action="cos">
+                cos
+            </button>
+
+            <button class="btn scientific-btn" data-action="tan">
+                tan
+            </button>
+
+            <button class="btn operator-btn" data-value="-">
+                −
+            </button>
+
+
+            <!-- Row 4 -->
+            <button class="btn scientific-btn" data-action="log">
+                log
+            </button>
+
+            <button class="btn scientific-btn" data-action="ln">
+                ln
+            </button>
+
+            <button class="btn scientific-btn" data-value="(">
+                (
+            </button>
+
+            <button class="btn operator-btn" data-value="+">
+                +
+            </button>
+
+
+            <!-- Row 5 -->
+            <button class="btn number-btn" data-value="7">
+                7
+            </button>
+
+            <button class="btn number-btn" data-value="8">
+                8
+            </button>
+
+            <button class="btn number-btn" data-value="9">
+                9
+            </button>
+
+            <button class="btn scientific-btn" data-value=")">
+                )
+            </button>
+
+
+            <!-- Row 6 -->
+            <button class="btn number-btn" data-value="4">
+                4
+            </button>
+
+            <button class="btn number-btn" data-value="5">
+                5
+            </button>
+
+            <button class="btn number-btn" data-value="6">
+                6
+            </button>
+
+            <button class="btn scientific-btn" data-value="PI">
+                π
+            </button>
+
+
+            <!-- Row 7 -->
+            <button class="btn number-btn" data-value="1">
+                1
+            </button>
+
+            <button class="btn number-btn" data-value="2">
+                2
+            </button>
+
+            <button class="btn number-btn" data-value="3">
+                3
+            </button>
+
+            <button class="btn scientific-btn" data-value="E">
+                e
+            </button>
+
+
+            <!-- Row 8 -->
+            <button class="btn number-btn zero-btn" data-value="0">
+                0
+            </button>
+
+            <button class="btn number-btn" data-value=".">
+                .
+            </button>
+
+            <button class="btn operator-btn equal-btn" data-action="calculate">
+                =
+            </button>
+
+        </section>
+
+
+        <!-- Calculator Footer -->
+        <footer class="calculator-footer">
+            <p>Scientific Calculator • HTML • CSS • JavaScript</p>
+        </footer>
+
+    </main>
+
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
